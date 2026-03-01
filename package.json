@@ -1,0 +1,30 @@
+{
+  "name": "kiss-choose-your-game-mode",
+  "version": "1.0.0",
+  "description": "DKT Zambia × Kiss Condoms - Youth SRH Education Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "zambia",
+    "srh",
+    "health",
+    "education",
+    "dkt",
+    "kiss-condoms"
+  ],
+  "author": "DKT Zambia",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.22.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "type": "commonjs"
+}
